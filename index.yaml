@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   aws-sigv4-proxy:
   - apiVersion: v2
+    appVersion: v0.2.1
+    created: "2026-12-11T07:35:40.194740277Z"
+    description: SigV4 signing proxy to access AWS services.
+    digest: 7bae7a90172ca3075e89627852b2bdff539fb7d81d5e4575e2ee54ebfa507f22
+    name: aws-sigv4-proxy
+    type: application
+    urls:
+    - https://github.com/alex-karpenko/helm-charts/releases/download/aws-sigv4-proxy-0.2.1/aws-sigv4-proxy-0.2.1.tgz
+    version: 0.2.1
+  - apiVersion: v2
     appVersion: v0.2.0
     created: "2026-11-28T12:44:03.478057139Z"
     description: SigV4 signing proxy to access AWS services.
@@ -112,6 +122,16 @@ entries:
     - https://github.com/alex-karpenko/helm-charts/releases/download/aws-sigv4-proxy-0.1.1/aws-sigv4-proxy-0.1.1.tgz
     version: 0.1.1
   git-events-runner:
+  - apiVersion: v2
+    appVersion: v0.6.1
+    created: "2026-12-11T07:35:40.398616629Z"
+    description: K8s operator to run jobs on git repo changes
+    digest: 8b2d5146f69d47a84467a0d433e87888e658ffad5b4c1b9a8436e223df79e924
+    name: git-events-runner
+    type: application
+    urls:
+    - https://github.com/alex-karpenko/helm-charts/releases/download/git-events-runner-0.6.1/git-events-runner-0.6.1.tgz
+    version: 0.6.1
   - apiVersion: v2
     appVersion: v0.6.0
     created: "2026-11-27T18:19:39.066782015Z"
@@ -484,6 +504,16 @@ entries:
     version: 0.0.16
   http-dragonfly:
   - apiVersion: v2
+    appVersion: v0.5.4
+    created: "2026-12-11T07:35:40.68758868Z"
+    description: http-dragonfly Helm chart
+    digest: f33636370972ebea4fe54bacb0363d7cf2ccc28170e498e830cd050fc4aef2c0
+    name: http-dragonfly
+    type: application
+    urls:
+    - https://github.com/alex-karpenko/helm-charts/releases/download/http-dragonfly-0.5.4/http-dragonfly-0.5.4.tgz
+    version: 0.5.4
+  - apiVersion: v2
     appVersion: v0.5.3
     created: "2026-11-26T18:15:59.977029907Z"
     description: http-dragonfly Helm chart
@@ -804,6 +834,16 @@ entries:
     - https://github.com/alex-karpenko/helm-charts/releases/download/http-dragonfly-0.1.0/http-dragonfly-0.1.0.tgz
     version: 0.1.0
   psql-query-exporter:
+  - apiVersion: v2
+    appVersion: v0.3.10
+    created: "2026-12-11T07:35:40.930330021Z"
+    description: psql-query-exporter Helm chart
+    digest: f221f5181c2e497551050471f946ffbd7fdc3ca427c46a5ff520e739fb6cadca
+    name: psql-query-exporter
+    type: application
+    urls:
+    - https://github.com/alex-karpenko/helm-charts/releases/download/psql-query-exporter-0.5.10/psql-query-exporter-0.5.10.tgz
+    version: 0.5.10
   - apiVersion: v2
     appVersion: v0.3.9
     created: "2026-11-27T18:19:39.282421825Z"
@@ -1164,4 +1204,4 @@ entries:
     urls:
     - https://github.com/alex-karpenko/helm-charts/releases/download/psql-query-exporter-0.3.0/psql-query-exporter-0.3.0.tgz
     version: 0.3.0
-generated: "2026-11-28T12:44:03.478321733Z"
+generated: "2026-12-11T07:35:40.930741089Z"
